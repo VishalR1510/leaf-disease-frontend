@@ -4,7 +4,7 @@ import ImageUploader from "@/components/ImageUploader";
 import ResultPanel from "@/components/ResultPanel";
 import { useToast } from "@/hooks/use-toast";
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
+const API_BASE_URL = import.meta.env.VITE_API_URL || "https://leaf-disease-backend-8t8p.onrender.com";
 
 export interface AnalysisResult {
   plant_name: string;
