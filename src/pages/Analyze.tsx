@@ -83,7 +83,7 @@ const Analyze = () => {
   return (
     <div className="flex min-h-screen flex-col bg-background">
       <Navbar />
-      <main className="container mx-auto flex flex-1 gap-6 px-6 py-8">
+      <main className="container mx-auto flex flex-1 flex-col gap-6 px-6 py-8 md:flex-row">
         <div className="flex-1">
           <ImageUploader onAnalyze={handleAnalyze} isLoading={isLoading} />
         </div>

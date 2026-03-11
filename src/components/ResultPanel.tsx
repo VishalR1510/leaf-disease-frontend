@@ -51,10 +51,10 @@ const ResultPanel = ({ result }: ResultPanelProps) => {
 
   return (
     <div
-      className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-card animate-fade-in"
+      className="flex flex-col rounded-2xl border border-border bg-card p-4 shadow-card animate-fade-in sm:p-6 md:h-full"
       style={{ animationDelay: "0.1s", opacity: 0 }}
     >
-      <h2 className="mb-4 text-lg font-semibold text-foreground">Detection Result</h2>
+      <h2 className="mb-4 text-base font-semibold text-foreground sm:text-lg">Detection Result</h2>
 
       {result ? (
         <div className="flex flex-1 flex-col gap-4 overflow-y-auto">

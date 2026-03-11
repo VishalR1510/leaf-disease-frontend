@@ -35,8 +35,8 @@ const ImageUploader = ({ onAnalyze, isLoading = false }: ImageUploaderProps) => 
   };
 
   return (
-    <div className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-card animate-fade-in">
-      <h2 className="mb-4 text-lg font-semibold text-foreground">Upload Leaf Image</h2>
+    <div className="flex h-full flex-col rounded-2xl border border-border bg-card p-4 shadow-card animate-fade-in sm:p-6">
+      <h2 className="mb-4 text-base font-semibold text-foreground sm:text-lg">Upload Leaf Image</h2>
 
       <div
         onDragOver={(e) => { e.preventDefault(); setIsDragging(true); }}
@@ -44,13 +44,13 @@ const ImageUploader = ({ onAnalyze, isLoading = false }: ImageUploaderProps) => 
         onDrop={onDrop}
         className={`flex flex-1 flex-col items-center justify-center rounded-xl border-2 border-dashed transition-colors duration-200 ${
           isDragging ? "border-primary bg-primary/5" : "border-border bg-muted/40"
-        } ${preview ? "p-4" : "p-8"}`}
+        } ${preview ? "p-2 sm:p-4" : "p-4 sm:p-8"}`}
       >
         {preview ? (
           <img
             src={preview}
             alt="Leaf preview"
-            className="max-h-64 rounded-lg object-contain"
+            className="max-h-40 rounded-lg object-contain sm:max-h-64"
           />
         ) : (
           <div className="flex flex-col items-center gap-3 text-muted-foreground">
