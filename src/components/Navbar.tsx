@@ -1,4 +1,4 @@
-import { Leaf, Github } from "lucide-react";
+import { Leaf } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Navbar = () => {
@@ -19,11 +19,6 @@ const Navbar = () => {
           <Button variant="ghost" size="sm" className="rounded-full text-xs text-primary-foreground/90 hover:bg-primary-foreground/10 hover:text-primary-foreground sm:size-auto sm:text-sm">
             About
           </Button>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer">
-            <Button variant="ghost" size="sm" className="rounded-full text-primary-foreground/90 hover:bg-primary-foreground/10 hover:text-primary-foreground sm:size-auto">
-              <Github className="h-4 w-4 sm:h-5 sm:w-5" />
-            </Button>
-          </a>
         </div>
       </div>
     </nav>
